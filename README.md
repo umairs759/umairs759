@@ -43,6 +43,7 @@ I build with a **specification-first, AI-assisted** workflow: I define the probl
 | | |
 | :-- | :-- |
 | 🎓 **Studying** | BS Cyber Security, University of Central Punjab (UCP), Lahore |
+| 🛡️ **Ongoing training** | Cyber Security (Advance) program at **Bano Qabil** (Lahore) |
 | 🌐 **Community** | Associate Microsoft Learn Student Ambassador (MLSA) · 2026 Gemini Student Ambassador (GSAP) |
 | 🔒 **Active focus** | Web pentesting labs (PortSwigger, TryHackMe), MCP / AI-agent security, Linux endpoint defense |
 | 📚 **Learning** | Python backend engineering, SQL & data governance, cloud security |
@@ -92,6 +93,7 @@ Legend: 🤖 AI-assisted build · ⚡ hand-built, vanilla
 | Foundations of Cybersecurity | Google (Coursera) | NIST & CIA frameworks, SIEM basics, threat intelligence | ✅ Verified |
 | Cybersecurity Job Simulation | Deloitte (Forage) | Network defense, log investigation, alert triage | ✅ Completed |
 | Gen AI Academy APAC Ideathon | Google Cloud | Cloud-native AI security architecture (SecOps-AI) | ✅ Completed |
+| Cyber Security (Advance) Track | Bano Qabil (Lahore) | Practical offensive/defensive security, network and web labs | 🔄 Ongoing |
 | DP-800: AI-Enabled Database Solutions | Microsoft | Database administration, T-SQL, data security | 🎯 Exam 31 Dec 2026 |
 
 </details>
@@ -103,10 +105,9 @@ Legend: 🤖 AI-assisted build · ⚡ hand-built, vanilla
 - 🌐 **Associate Microsoft Learn Student Ambassador:** promoted under the Community Influencer Track; organized an in-person **Database Development & DevOps Workshop** at UCP.
 - ✨ **2026 Gemini Student Ambassador (GSAP):** official Google Student Ambassador at UCP; co-hosted **Cloud Threat Hunters** with GDGoC UCP (50+ attendees).
 - 🚩 **Digital Pakistan Cybersecurity Hackathon (DPCH 2026):** national CTF and security challenges with **Team RootSentinel**.
-- 🎓 **Harvard Aspire Leaders Program (Cohort 4):** completed the global leadership curriculum and Masterclass Marathon.
 - 🎖️ **Alibaba Cloud AI Hackathon Pakistan:** **Grade 2A** placement.
 - 🌍 **International Research Olympiad (IRO):** **Top 20% globally**.
-- 🛡️ **Bano Qabil Cyber Security (Advance):** qualified with **85/100** on the entry assessment; ongoing labs on PortSwigger Web Security Academy and TryHackMe.
+- 🛡️ **Bano Qabil Cyber Security (Advance):** qualified with **85/100** on the entry assessment and currently enrolled, alongside active labs on **PortSwigger Web Security Academy** and **TryHackMe**.
 
 </details>
 
